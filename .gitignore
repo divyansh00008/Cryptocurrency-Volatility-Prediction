@@ -1,0 +1,14 @@
+# Essential Ignore List
+venv/
+__pycache__/
+.DS_Store
+.vscode/
+data/*.csv
+data/*.xlsx
+
+# Keep models for Streamlit deployment (Uncomment if models are >50MB)
+# models/*.pkl
+# Exclude the large model file
+models/volatility_model.pkl
+
+# (Keep your other ignores like venv/ and .DS_Store too)
